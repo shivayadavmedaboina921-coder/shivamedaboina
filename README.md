@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋I'm Shiva Medaboina!<br><br>🎓 B.Tech Final-Year Student | Aspiring Data Analyst<br><br>💻 Skills: Excel, SQL, Python, Power BI<br><br>📊 Interested in Data Analytics, Business Intelligence, and Generative AI.<br><br>🚀 Working on real-world projects, building dashboards, and learning new technologies.<br><br>🌱 Passionate about learning, problem-solving, and growing my technical skills.
+👋I'm Shiva Medaboina<br><br>🎓 B.Tech Final-Year Student | Aspiring Data Analyst<br><br>💻 Skills: Excel, SQL, Python, Power BI<br><br>📊 Interested in Data Analytics, Business Intelligence, and Generative AI.<br><br>🚀 Working on real-world projects, building dashboards, and learning new technologies.<br><br>🌱 Passionate about learning, problem-solving, and growing my technical skills.
 
 
 ## 🌐 Socials:
